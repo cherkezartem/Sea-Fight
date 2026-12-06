@@ -95,7 +95,7 @@ def draw_text_win(player: int):
     p_text.goto(0, 375)
     p_text.pendown()
     text = "Переміг червоний гравець"
-    if player == 0:
+    if player == 1:
         p_text.color("red")
     else:
         p_text.color("#007BFF")

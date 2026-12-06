@@ -63,7 +63,7 @@ def button_click(x, y, cur_ships, cur_cells):
     if y <= -190 and y >= -250 and selected_ship[0] != None:
         # reset but
         if x >= 300 and x <= 450:
-            cur_ships [selected_ship[0]].x = selected_ship[0].start_x
+            [selected_ship[0]].x = selected_ship[0].start_x
             selected_ship[0].y = selected_ship[0].start_y
             selected_ship[0].rotate = 270
         # rotate but
@@ -145,8 +145,9 @@ def click(x: float, y: float):
             else:
                 if mode_play[0] == "pc":
                     arrangement_bot()
+                    player_turn[0] = 1
                 game_phase[0] = "fight"
-                for ship in ships_p2:
+                for ship in ships_p2 and ships:
                     ship.paint.clear()
                 p_field.clear()
                 draw_field(int((-N - 1) * SIZE), int(-N/2 * SIZE), 10)
@@ -174,6 +175,8 @@ def click(x: float, y: float):
     
     elif game_phase[0] == "fight":
         fight_click(x, y)
+        if mode_play[0] == "pc":
+            shoot()
 
     screen.update()
 

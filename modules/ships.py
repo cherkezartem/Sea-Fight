@@ -47,15 +47,15 @@ class Ship():
 # Список кораблей.
 ships = [
     Ship(300, 250, "orange", "#f9b062", 4),
-    Ship(375, 250, "green","#61ff56", 3),
-    Ship(375, 75, "green","#61ff56", 3),
-    Ship(450, 250, "blue", "#56e6ff", 2),
-    Ship(450, 125, "blue","#56e6ff", 2),
-    Ship(450, 0, "blue","#56e6ff", 2),
-    Ship(525, 250, "purple","#ff56f9", 1),
-    Ship(525, 175, "purple","#ff56f9", 1),
-    Ship(525, 100, "purple","#ff56f9", 1),
-    Ship(525, 25, "purple","#ff56f9", 1)
+    # Ship(375, 250, "green","#61ff56", 3),
+    # Ship(375, 75, "green","#61ff56", 3),
+    # Ship(450, 250, "blue", "#56e6ff", 2),
+    # Ship(450, 125, "blue","#56e6ff", 2),
+    # Ship(450, 0, "blue","#56e6ff", 2),
+    # Ship(525, 250, "purple","#ff56f9", 1),
+    # Ship(525, 175, "purple","#ff56f9", 1),
+    # Ship(525, 100, "purple","#ff56f9", 1),
+    # Ship(525, 25, "purple","#ff56f9", 1)
 ]
 ships_p2 = [
     Ship(300, 250, "orange", "#f9b062", 4),

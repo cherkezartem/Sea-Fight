@@ -85,5 +85,6 @@ def fight_click(x: float, y: float):
                 if check_win(cur_cells):
                     show_ships()
                     draw_text_win(player_turn[0])
+                    game_phase[0] = "end"
     turn_arrow()
     screen.update()
