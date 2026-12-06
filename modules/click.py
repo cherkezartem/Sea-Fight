@@ -4,6 +4,7 @@ from .draw import *
 from .find_index import * 
 from .field import *
 from .fight import * 
+from .bot import * 
 
 # Клик по клеточкам.
 def cell_click(index_x, index_y, cur_cells, cur_ships):
@@ -134,14 +135,16 @@ def click(x: float, y: float):
             if ship.save == False:
                 change_turn = False
                 break
-        if change_turn == True:
-            if player_turn[0] == 0:
+        if change_turn == True: 
+            if player_turn[0] == 0 and mode_play[0] == "friend":
                 player_turn[0] = 1
                 cur_ships = ships_p2
                 text("#007BFF", "синього")
                 for ship in ships:
                     ship.paint.clear()
             else:
+                if mode_play[0] == "pc":
+                    arrangement_bot()
                 game_phase[0] = "fight"
                 for ship in ships_p2:
                     ship.paint.clear()
