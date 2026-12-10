@@ -143,7 +143,7 @@ def click(x: float, y: float):
                 for ship in ships:
                     ship.paint.clear()
             else:
-                if mode_play[0] == "pc":
+                if mode_play[0] in ["pc", "hard_pc"]:
                     arrangement_bot()
                     player_turn[0] = 1
                 game_phase[0] = "fight"
@@ -177,6 +177,8 @@ def click(x: float, y: float):
         fight_click(x, y)
         if mode_play[0] == "pc":
             shoot()
+        elif mode_play[0] == "hard_pc":
+            shoot_hard_bot()
 
     screen.update()
 
